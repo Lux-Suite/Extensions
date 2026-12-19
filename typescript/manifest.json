@@ -1,0 +1,71 @@
+{
+  "id": "typescript",
+  "name": "TypeScript and JavaScript",
+  "author": "Lux",
+  "version": "1.0.0",
+  "manifestVersion": 1,
+  "languages": [
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "extensions": [
+        ".ts",
+        ".mts",
+        ".cts"
+      ],
+      "grammar": {
+        "scope": "source.ts",
+        "path": "grammars/typescript.tmLanguage.json"
+      }
+    },
+    {
+      "id": "javascript",
+      "name": "JavaScript",
+      "extensions": [
+        ".js",
+        ".mjs",
+        ".cjs"
+      ],
+      "grammar": {
+        "scope": "source.js",
+        "path": "grammars/javascript.tmLanguage.json"
+      }
+    },
+    {
+      "id": "typescriptreact",
+      "name": "TypeScript React",
+      "extensions": [
+        ".tsx"
+      ],
+      "grammar": {
+        "scope": "source.tsx",
+        "path": "grammars/tsx.tmLanguage.json"
+      }
+    },
+    {
+      "id": "javascriptreact",
+      "name": "JavaScript React",
+      "extensions": [
+        ".jsx"
+      ],
+      "grammar": {
+        "scope": "source.js.jsx",
+        "path": "grammars/jsx.tmLanguage.json"
+      }
+    }
+  ],
+  "lsp": {
+    "path": "node_modules/typescript-language-server/lib/cli.mjs",
+    "command": "node",
+    "args": [
+      "${serverPath}",
+      "--stdio"
+    ],
+    "transport": "stdio",
+    "initializationOptions": {
+      "tsserver": {
+        "fallbackPath": "${extensionPath}/node_modules/typescript/lib/tsserver.js"
+      }
+    }
+  }
+}
