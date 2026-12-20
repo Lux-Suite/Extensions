@@ -1,0 +1,24 @@
+{
+  "id": "rust",
+  "name": "Rust language support",
+  "author": "Lux Suite",
+  "version": "1.0.0",
+  "manifestVersion": 1,
+  "languages": [
+    {
+      "id": "rust",
+      "name": "Rust",
+      "extensions": [".rs"],
+      "grammar": {
+        "scope": "source.rust",
+        "path": "./grammars/rust.tmLanguage.json"
+      }
+    }
+  ],
+  "lsp": {
+    "path": "./server/rust-analyzer.exe",
+    "command": "${serverPath}",
+    "args": [],
+    "transport": "stdio"
+  }
+}

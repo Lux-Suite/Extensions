@@ -1,0 +1,51 @@
+{
+  "id": "go",
+  "name": "Go language support",
+  "author": "Lux Suite",
+  "version": "1.0.0",
+  "manifestVersion": 1,
+  "languages": [
+    {
+      "id": "go",
+      "name": "Go",
+      "extensions": [".go"],
+      "grammar": {
+        "scope": "source.go",
+        "path": "grammars/go.tmLanguage.json"
+      }
+    },
+    {
+      "id": "go.mod",
+      "name": "Go Module",
+      "filenames": ["go.mod"],
+      "grammar": {
+        "scope": "go.mod",
+        "path": "grammars/go.mod.tmLanguage.json"
+      }
+    },
+    {
+      "id": "go.sum",
+      "name": "Go Checksum",
+      "filenames": ["go.sum", "go.work.sum"],
+      "grammar": {
+        "scope": "go.sum",
+        "path": "grammars/go.sum.tmLanguage.json"
+      }
+    },
+    {
+      "id": "go.work",
+      "name": "Go Workspace",
+      "filenames": ["go.work"],
+      "grammar": {
+        "scope": "go.mod",
+        "path": "grammars/go.mod.tmLanguage.json"
+      }
+    }
+  ],
+  "lsp": {
+    "path": "server/gopls.exe",
+    "command": "${serverPath}",
+    "args": [],
+    "transport": "stdio"
+  }
+}

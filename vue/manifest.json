@@ -1,0 +1,32 @@
+{
+  "id": "vue",
+  "name": "Vue language support",
+  "author": "Lux Suite",
+  "version": "1.0.0",
+  "manifestVersion": 1,
+  "languages": [
+    {
+      "id": "vue",
+      "name": "Vue",
+      "extensions": [".vue"],
+      "grammar": {
+        "scope": "text.html.vue",
+        "path": "grammars/vue.tmLanguage.json"
+      }
+    }
+  ],
+  "lsp": {
+    "path": "node_modules/@vue/language-server/bin/vue-language-server.js",
+    "command": "node",
+    "args": ["${serverPath}", "--stdio"],
+    "transport": "stdio",
+    "initializationOptions": {
+      "typescript": {
+        "tsdk": "${extensionPath}/node_modules/typescript/lib"
+      },
+      "vue": {
+        "hybridMode": false
+      }
+    }
+  }
+}
